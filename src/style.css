@@ -128,11 +128,13 @@ body {
   background: rgba(5, 3, 15, 0.75);
   min-height: 320px;
   max-height: 420px;
-  overflow: visible;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .chat-history {
-  height: 100%;
+  flex: 1;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
